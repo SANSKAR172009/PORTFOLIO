@@ -36,7 +36,7 @@ B.Tech in Computer Science & Engineering (AI & ML), Newton School of Technology.
 
 ## S&AI-Projects Contributions
 
-All ten pull requests below were submitted to [S-AI-Projects/ML-For-Beginners](https://github.com/S-AI-Projects/ML-For-Beginners) between 18 and 20 November 2026. Their status was open on 25 November 2026.
+All ten pull requests below were submitted to [S-AI-Projects/ML-For-Beginners](https://github.com/S-AI-Projects/ML-For-Beginners) between 18 and 20 November 2026. All ten were open when checked on 28 November 2026; the linked GitHub pages are the source of truth for current review, checks, and merge status. They are described as submitted contributions, not merged work.
 
 | Task ID | Contribution | Pull request |
 | --- | --- | --- |

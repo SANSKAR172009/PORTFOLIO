@@ -1487,6 +1487,13 @@
       resize: vertical;
     }
 
+    .contact-form-note {
+      margin-top: -0.3rem;
+      color: var(--text-muted);
+      font-size: 0.76rem;
+      line-height: 1.5;
+    }
+
     .site-footer {
       border-top: 1px solid rgba(255, 255, 255, 0.08);
       background: rgba(3, 3, 8, 0.9);
@@ -1814,7 +1821,7 @@
             Into <span class="gradient-text">Reality</span>
           </h2>
           <p class="section-copy">
-            I’m a B.Tech student in Computer Science &amp; Engineering (AI &amp; ML) at Newton School of Technology in academic year 2026, focused on AI/ML, developer tools, and systems programming. I build and document individual projects, including NEBULA, a Groq-powered inference playground, and a Python MiniGit implementation. I’m seeking software engineering and AI/ML internship opportunities where I can contribute to practical products and grow through engineering work.
+            I’m studying Computer Science &amp; Engineering (AI &amp; ML) at Newton School of Technology. I learn by building systems I can inspect and explain: a Python MiniGit CLI, a Groq-powered streaming playground, and an educational self-attention demo. I document each project’s implementation and limitations, and I’m looking for software engineering or AI/ML internships where I can contribute to practical products.
           </p>
 
           <ul class="about-facts">
@@ -1828,7 +1835,7 @@
             </li>
             <li class="about-fact-item">
               <span class="about-fact-icon">📋</span>
-              <div><strong>10 S&amp;AI Course Pull Requests</strong> <span class="muted">— Tasks R37-T011 to R37-T020 (Open on 25 Nov 2026)</span></div>
+              <div><strong>10 S&amp;AI Course Pull Requests</strong> <span class="muted">— Tasks R37-T011 to R37-T020; submitted, with current status linked below</span></div>
             </li>
           </ul>
 
@@ -1906,7 +1913,7 @@
               <h3 class="project-card-title">NEBULA — Groq AI Playground</h3>
               <div class="project-card-sub">Streaming LLM Workspace</div>
               <p class="project-card-desc">
-                An AI playground for exploring model responses, prompt analysis, and streaming inference through Groq with live request telemetry.
+                An AI playground for model responses, prompt analysis, and streaming inference through Groq. The preview on this portfolio is simulated; the repository links to the API client implementation.
               </p>
               <div class="project-evidence-list">
                 <div><strong>Problem</strong>Model experimentation is difficult to compare when prompt controls and request feedback are scattered across tools.</div>
@@ -2038,7 +2045,7 @@
               <span class="gradient-text">I Apply</span>
             </h2>
             <p class="section-copy" style="margin-bottom: 1.75rem;">
-              Each skill links directly to source code or a submitted course pull request where I applied it in practice.
+              Each skill is paired with a code or pull-request example so you can inspect how I applied it. I list evidence instead of unverified proficiency ratings.
             </p>
             <a href="#skills-evidence" class="devx-btn">
               <span>Explore Evidence Links</span>
@@ -2335,7 +2342,7 @@
           S&amp;AI Open-Source <span class="gradient-text">Contributions</span>
         </h2>
         <div class="summary-banner">
-          Repository: <a href="https://github.com/S-AI-Projects/ML-For-Beginners" target="_blank" rel="noopener noreferrer">S-AI-Projects / ML-For-Beginners</a>. I submitted these 10 pull requests from 18–20 November 2026. All were open on 25 November 2026; the links below show the official review status and code changes.
+          Repository: <a href="https://github.com/S-AI-Projects/ML-For-Beginners" target="_blank" rel="noopener noreferrer">S-AI-Projects / ML-For-Beginners</a>. I submitted these 10 pull requests from 18–20 November 2026. All ten were open when I checked on 28 November 2026; they are presented as submitted work, not merged contributions. Open a PR for its latest status, review, checks, and code changes.
         </div>
 
         <div class="prs-grid">
@@ -2422,7 +2429,7 @@
 
         <!-- Education & Verified Work -->
         <div id="journey">
-          <span class="eyebrow">Education &amp; Verified Work</span>
+          <span class="eyebrow">Education &amp; Achievements</span>
           <div class="edu-grid">
             <div class="edu-card">
               <div class="edu-meta">
@@ -2439,7 +2446,7 @@
                 <span class="edu-org">S-AI-Projects &middot; ML-For-Beginners</span>
               </div>
               <h3>10 Course Pull Requests Submitted</h3>
-              <p>Submitted ten documented contributions covering local ML examples, input boundaries, evaluation splits, rubric checks, and action validation. Open on 25 November 2026; not presented as merged.</p>
+              <p>Ten linked submissions cover local ML examples, input boundaries, evaluation splits, rubric checks, and action validation. They were open when checked on 28 November 2026; the linked GitHub pages show any later review or merge outcome.</p>
             </div>
           </div>
         </div>
@@ -2518,9 +2525,10 @@
         </div>
 
         <form class="contact-form-card" onsubmit="handleContactSubmit(event)">
-          <input type="text" id="contact-name" class="cosmic-input" placeholder="Your Name" required>
-          <input type="email" id="contact-email" class="cosmic-input" placeholder="Your Email" required>
-          <textarea id="contact-message" class="cosmic-input" placeholder="Your Message" required></textarea>
+          <input type="text" id="contact-name" class="cosmic-input" placeholder="Your Name" aria-label="Your name" required>
+          <input type="email" id="contact-email" class="cosmic-input" placeholder="Your Email" aria-label="Your email address" required>
+          <textarea id="contact-message" class="cosmic-input" placeholder="Your Message" aria-label="Your message" required></textarea>
+          <p class="contact-form-note">Submitting opens your email app with the message filled in. This site does not send or store the form.</p>
           <button type="submit" class="devx-btn devx-btn-gradient" style="width: 100%; padding: 0.85rem 1.25rem;">
             <span>Send Message</span>
             <span>&rarr;</span>
@@ -2718,7 +2726,7 @@
       skills: "Applied skills shown in this portfolio include Python CLI and object-model work, JavaScript interfaces and async streaming, HTML/CSS, Groq API integration, prompt analysis, classification metrics, chronological time-series splits, input validation, and GitHub pull-request workflows. Each skill links to code or a submitted PR.",
       transformer: "In Transformer models, Self-Attention allows every token in an input sequence to dynamically score its relevance against every other token. It works through Query (Q), Key (K), and Value (V) projections: Attention(Q, K, V) = softmax((Q * K^T) / sqrt(d_k)) * V.",
       newton: "Sanskar is studying B.Tech in Computer Science & Engineering (AI & ML) at Newton School of Technology. His portfolio links project code and course contributions so visitors can inspect the work directly.",
-      opensources: "Sanskar submitted ten S&AI-Projects pull requests, Tasks R37-T011 through R37-T020, from 18–20 November 2026. They cover local ML examples, rubric checks, token-budget exercises, chronological validation splits, tool-action gates, and classification metrics. All ten were open on 25 November 2026; each official PR is linked in the contributions section.",
+      opensources: "Sanskar submitted ten S&AI-Projects pull requests, Tasks R37-T011 through R37-T020, from 18–20 November 2026. They cover local ML examples, rubric checks, token-budget exercises, chronological validation splits, tool-action gates, and classification metrics. All ten were open when checked on 28 November 2026; each official PR is linked in the contributions section for its latest review and merge status.",
       focus: "Sanskar is seeking software engineering and AI/ML internship opportunities, with current portfolio work focused on Python systems, AI/ML examples, and developer tools.",
       mindset: "'Learn by Building' means rejecting tutorial paralysis. When you write a Git clone from scratch, you truly understand DAGs, content hashes, and index trees. When you build a Groq inference playground, you understand memory bandwidth, streaming latency, and tokens/sec.",
       contact: "Sanskar is actively open to internship opportunities, research collaborations, hackathons, and mentorship. You can reach him directly at sanskarsoni531@gmail.com, connect on LinkedIn (Sanskar Soni), or explore his public repositories on GitHub (@SANSKAR172009)."
