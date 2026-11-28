@@ -1000,7 +1000,9 @@
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.035);
       border: 1px solid rgba(255, 255, 255, 0.07);
-      white-space: nowrap;
+      max-width: 62%;
+      line-height: 1.35;
+      text-align: right;
     }
 
     /* ==========================================================================
@@ -1919,6 +1921,7 @@
                 <div><strong>Problem</strong>Model experimentation is difficult to compare when prompt controls and request feedback are scattered across tools.</div>
                 <div><strong>Architecture</strong>JavaScript browser UI connected to a Groq API client for streamed responses; optional Vercel Edge API route documented for proxy deployment.</div>
                 <div><strong>Individual Project</strong>Built the playground interface, model and prompt controls, streaming display, and inference telemetry.</div>
+                <div><strong>Outcome</strong>The repository links to a request and stream client, local prompt-analysis utility, and telemetry interface. The sample stream on this page is simulated.</div>
               </div>
               <div class="tech-pill-row">
                 <span class="tech-pill">Groq LPU API</span>
@@ -1965,6 +1968,7 @@
                 <div><strong>Problem</strong>Git’s object model is hidden behind familiar commands, making it hard to see how files become stored snapshots.</div>
                 <div><strong>Architecture</strong>Python command modules work with repository objects, the staging index, references, and the working tree.</div>
                 <div><strong>Individual Project</strong>Built the Python implementation and interactive command walkthrough for hashing, staging, commits, and status.</div>
+                <div><strong>Outcome</strong>The linked CLI and architecture notes cover four workflows: hashing objects, staging changes, creating commits, and checking status. The in-page terminal is a scripted walkthrough.</div>
               </div>
               <div class="tech-pill-row">
                 <span class="tech-pill">Python</span>
@@ -2010,6 +2014,7 @@
                 <div><strong>Problem</strong>Self-attention is easier to discuss when a learner can see how changing the selected token changes displayed relationships.</div>
                 <div><strong>Architecture</strong>JavaScript reads a fixed example-weight map and updates score bars on hover/click. Illustrative values; no transformer model runs.</div>
                 <div><strong>Individual Project</strong>Implemented the token interaction, score-bar rendering, and explanatory limits in this page.</div>
+                <div><strong>Outcome</strong>Visitors can select four sample tokens and see the example score bars update. The values are fixed for teaching and do not come from model inference.</div>
               </div>
               <div class="tech-pill-row">
                 <span class="tech-pill">JavaScript</span>
@@ -2045,7 +2050,7 @@
               <span class="gradient-text">I Apply</span>
             </h2>
             <p class="section-copy" style="margin-bottom: 1.75rem;">
-              Each skill is paired with a code or pull-request example so you can inspect how I applied it. I list evidence instead of unverified proficiency ratings.
+              These examples show the scope of work I have completed: independent project builds, course pull requests, and deployment configuration. Each item links to code or a pull request so you can judge the evidence directly.
             </p>
             <a href="#skills-evidence" class="devx-btn">
               <span>Explore Evidence Links</span>
@@ -2114,15 +2119,15 @@
             <ul class="skill-rows">
               <li class="skill-row">
                 <a class="skill-link" href="https://github.com/SANSKAR172009/LLM-PIPELINE-EXPLORER/tree/main/src/minigit" target="_blank" rel="noopener noreferrer">Python</a>
-                <span class="skill-pill">CLI &amp; object model</span>
+                <span class="skill-pill">MiniGit CLI project</span>
               </li>
               <li class="skill-row">
                 <a class="skill-link" href="https://github.com/SANSKAR172009/GROQ-PLAYGROUND/tree/main/src/scripts" target="_blank" rel="noopener noreferrer">JavaScript</a>
-                <span class="skill-pill">UI &amp; async streaming</span>
+                <span class="skill-pill">UI &amp; async stream client</span>
               </li>
               <li class="skill-row">
                 <a class="skill-link" href="https://github.com/SANSKAR172009/PORTFOLIO/blob/main/index.html" target="_blank" rel="noopener noreferrer">HTML &amp; CSS</a>
-                <span class="skill-pill">Portfolio interface</span>
+                <span class="skill-pill">Portfolio &amp; interactive UI</span>
               </li>
             </ul>
           </div>
@@ -2135,19 +2140,19 @@
             <ul class="skill-rows">
               <li class="skill-row">
                 <a class="skill-link" href="https://github.com/SANSKAR172009/GROQ-PLAYGROUND/blob/main/src/scripts/api.js" target="_blank" rel="noopener noreferrer">Groq API streaming</a>
-                <span class="skill-pill">Request &amp; stream client</span>
+                <span class="skill-pill">Request + response stream handling</span>
               </li>
               <li class="skill-row">
                 <a class="skill-link" href="https://github.com/SANSKAR172009/GROQ-PLAYGROUND/blob/main/src/scripts/analyzer.js" target="_blank" rel="noopener noreferrer">Prompt analysis</a>
-                <span class="skill-pill">Local prompt heuristics</span>
+                <span class="skill-pill">Local heuristics; no model scoring</span>
               </li>
               <li class="skill-row">
                 <a class="skill-link" href="https://github.com/S-AI-Projects/ML-For-Beginners/pull/99" target="_blank" rel="noopener noreferrer">Classification metrics</a>
-                <span class="skill-pill">Precision &amp; recall</span>
+                <span class="skill-pill">Confusion counts, precision, recall</span>
               </li>
               <li class="skill-row">
                 <a class="skill-link" href="https://github.com/S-AI-Projects/ML-For-Beginners/pull/96" target="_blank" rel="noopener noreferrer">Time-series evaluation</a>
-                <span class="skill-pill">Chronological split</span>
+                <span class="skill-pill">Chronological 60 / 20 / 20 split</span>
               </li>
             </ul>
           </div>
@@ -2160,19 +2165,19 @@
             <ul class="skill-rows">
               <li class="skill-row">
                 <a class="skill-link" href="https://github.com/S-AI-Projects/ML-For-Beginners/pull/77" target="_blank" rel="noopener noreferrer">GitHub pull requests</a>
-                <span class="skill-pill">Branch, submit, review</span>
+                <span class="skill-pill">10 course PRs submitted</span>
               </li>
               <li class="skill-row">
                 <a class="skill-link" href="https://github.com/SANSKAR172009/GROQ-PLAYGROUND/blob/main/vercel.json" target="_blank" rel="noopener noreferrer">Vercel deployment</a>
-                <span class="skill-pill">Project configuration</span>
+                <span class="skill-pill">Project deployment configuration</span>
               </li>
               <li class="skill-row">
                 <a class="skill-link" href="https://github.com/SANSKAR172009/LLM-PIPELINE-EXPLORER/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener noreferrer">Git internals</a>
-                <span class="skill-pill">Objects &amp; references</span>
+                <span class="skill-pill">Objects, trees, commits, references</span>
               </li>
               <li class="skill-row">
                 <a class="skill-link" href="https://github.com/S-AI-Projects/ML-For-Beginners/pull/78" target="_blank" rel="noopener noreferrer">Input validation</a>
-                <span class="skill-pill">Boundary cases</span>
+                <span class="skill-pill">Zero, empty, mismatched vectors</span>
               </li>
             </ul>
           </div>
@@ -2185,19 +2190,19 @@
             <ul class="skill-rows">
               <li class="skill-row">
                 <a class="skill-link" href="https://github.com/S-AI-Projects/ML-For-Beginners/pull/94" target="_blank" rel="noopener noreferrer">Unit-testable examples</a>
-                <span class="skill-pill">Offline Python fixtures</span>
+                <span class="skill-pill">Offline fixtures &amp; edge cases</span>
               </li>
               <li class="skill-row">
                 <a class="skill-link" href="https://github.com/S-AI-Projects/ML-For-Beginners/pull/97" target="_blank" rel="noopener noreferrer">Action validation</a>
-                <span class="skill-pill">Allow-list &amp; schema</span>
+                <span class="skill-pill">Tool allow-list &amp; argument schema</span>
               </li>
               <li class="skill-row">
                 <a class="skill-link" href="https://github.com/S-AI-Projects/ML-For-Beginners/pull/98" target="_blank" rel="noopener noreferrer">Scenario checks</a>
-                <span class="skill-pill">PASS / FAIL / REVIEW</span>
+                <span class="skill-pill">PASS / FAIL / REVIEW outcomes</span>
               </li>
               <li class="skill-row">
                 <a class="skill-link" href="https://github.com/S-AI-Projects/ML-For-Beginners/pull/77" target="_blank" rel="noopener noreferrer">Deterministic simulation</a>
-                <span class="skill-pill">Bounded transitions</span>
+                <span class="skill-pill">3 states; 5-step episode cap</span>
               </li>
             </ul>
           </div>
@@ -2445,8 +2450,17 @@
                 <span class="edu-year">18–20 November 2026</span>
                 <span class="edu-org">S-AI-Projects &middot; ML-For-Beginners</span>
               </div>
-              <h3>10 Course Pull Requests Submitted</h3>
+              <h3>10 S&amp;AI Course Pull Requests Submitted</h3>
               <p>Ten linked submissions cover local ML examples, input boundaries, evaluation splits, rubric checks, and action validation. They were open when checked on 28 November 2026; the linked GitHub pages show any later review or merge outcome.</p>
+            </div>
+            <div class="edu-card">
+              <div class="edu-meta">
+                <span class="edu-year">3 documented builds</span>
+                <span class="edu-org">Individual projects</span>
+              </div>
+              <h3>Engineering Projects</h3>
+              <p>NEBULA, MiniGit, and Self-Attention Explorer each include my role, implementation notes, source links, and a clear description of what the portfolio demo does.</p>
+              <a class="pr-link" href="#projects">Review project evidence &rarr;</a>
             </div>
           </div>
         </div>
