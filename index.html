@@ -1833,7 +1833,7 @@
             </li>
             <li class="about-fact-item">
               <span class="about-fact-icon">⚡</span>
-              <div><strong>3 Documented Engineering Builds</strong> <span class="muted">— NEBULA, MiniGit CLI &amp; Self-Attention Explorer</span></div>
+              <div><strong>4 Documented Engineering Builds</strong> <span class="muted">— NEBULA, MiniGit CLI, Self-Attention &amp; Perplexity Explorers</span></div>
             </li>
             <li class="about-fact-item">
               <span class="about-fact-icon">📋</span>
@@ -1931,6 +1931,7 @@
               </div>
               <div class="project-links-row">
                 <a href="https://github.com/SANSKAR172009/GROQ-PLAYGROUND" target="_blank" rel="noopener noreferrer" class="project-text-link">Repository &amp; README &nearr;</a>
+                <a href="https://llm-pipeline-explorer-beta.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-text-link accent">Open Live Demo &nearr;</a>
                 <a href="https://github.com/SANSKAR172009/GROQ-PLAYGROUND/blob/main/src/scripts/api.js" target="_blank" rel="noopener noreferrer" class="project-text-link">Review stream client &nearr;</a>
                 <a href="https://github.com/SANSKAR172009/GROQ-PLAYGROUND/blob/main/src/scripts/analyzer.js" target="_blank" rel="noopener noreferrer" class="project-text-link">Review prompt analyzer &nearr;</a>
                 <a href="#labs" onclick="switchLabTab('nebula')" class="project-text-link accent">Open Local Preview &rarr;</a>
@@ -2029,6 +2030,47 @@
                 <a href="https://github.com/SANSKAR172009/PORTFOLIO/blob/main/index.html" target="_blank" rel="noopener noreferrer" class="project-text-link">Source Code &nearr;</a>
                 <a href="https://github.com/SANSKAR172009/PORTFOLIO#interactive-attention-demo" target="_blank" rel="noopener noreferrer" class="project-text-link">Docs &nearr;</a>
                 <a href="#labs" onclick="switchLabTab('attention')" class="project-text-link accent">Try Demo &rarr;</a>
+              </div>
+            </article>
+
+            <!-- Project 4: Perplexity Explorer -->
+            <article class="devx-project-card">
+              <div class="project-art-box">
+                <span class="project-tag-chip">Interactive Lab</span>
+                <svg viewBox="0 0 360 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <defs>
+                    <radialGradient id="p4glow" cx="50%" cy="50%" r="60%">
+                      <stop offset="0%" stop-color="#34d399" stop-opacity="0.6"/>
+                      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.22"/>
+                      <stop offset="100%" stop-color="transparent"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="360" height="220" fill="#060814"/>
+                  <rect width="360" height="220" fill="url(#p4glow)"/>
+                  <path d="M45 165 L100 138 L150 151 L205 80 L255 120 L315 52" fill="none" stroke="#bae6fd" stroke-width="3"/>
+                  <circle cx="100" cy="138" r="7" fill="#34d399"/>
+                  <circle cx="205" cy="80" r="8" fill="#38bdf8"/>
+                  <circle cx="315" cy="52" r="9" fill="#c4b5fd"/>
+                </svg>
+              </div>
+              <h3 class="project-card-title">Perplexity Explorer</h3>
+              <div class="project-card-sub">Token Probabilities &amp; Surprisal Lab</div>
+              <p class="project-card-desc">
+                An interactive browser lab for exploring next-token probabilities, softmax temperature, token surprisal, and sequence perplexity.
+              </p>
+              <div class="project-evidence-list">
+                <div><strong>Explore</strong>Evaluate text with curated examples and inspect token probabilities in context.</div>
+                <div><strong>Visualize</strong>Compare token surprisal, next-token candidates, and how temperature changes the probability distribution.</div>
+                <div><strong>Understand</strong>Follow the calculation from token probabilities and cross-entropy loss to sequence perplexity.</div>
+              </div>
+              <div class="tech-pill-row">
+                <span class="tech-pill">HTML</span>
+                <span class="tech-pill">CSS</span>
+                <span class="tech-pill">JavaScript</span>
+                <span class="tech-pill">Transformers.js Optional</span>
+              </div>
+              <div class="project-links-row">
+                <a href="https://perplexity-explorer-five-amber.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-text-link accent">Open Live Demo &nearr;</a>
               </div>
             </article>
           </div>
@@ -2458,11 +2500,11 @@
             </div>
             <div class="edu-card">
               <div class="edu-meta">
-                <span class="edu-year">3 documented builds</span>
+                <span class="edu-year">4 documented builds</span>
                 <span class="edu-org">Individual projects</span>
               </div>
               <h3>Engineering Projects</h3>
-              <p>Evidence includes a Groq request and stream client, a MiniGit CLI documented across four workflows, and an attention demo with four selectable tokens. Each write-up links to implementation evidence and states where the browser demo is simulated.</p>
+              <p>Evidence includes a Groq request and stream client, a MiniGit CLI documented across four workflows, an illustrative attention demo, and the Perplexity Explorer lab for token probabilities and surprisal. Each write-up links to implementation evidence and states where a browser demo is simulated.</p>
               <a class="pr-link" href="#projects">Review project evidence &rarr;</a>
             </div>
           </div>
@@ -2738,7 +2780,7 @@
     // 8. NEBULA Simulated Streaming Engine (exact responses from old portfolio)
     const aiResponses = {
       groq: "Groq LPUs (Language Processing Units) achieve extreme throughput (500+ Tokens/sec) by eliminating standard GPU memory bandwidth bottlenecks. Traditional GPUs rely on heavy HBM (High Bandwidth Memory) that throttles sequential token generation. In contrast, Groq's Tensor Streaming Processor architecture uses massive on-chip SRAM with deterministic compiler scheduling — delivering ultra-low latency inference for models like Llama 3.",
-      sanskar: "Sanskar Soni is a B.Tech CSE (AI & ML) student at Newton School of Technology in academic year 2026, with expected graduation in 2030. His portfolio highlights three individual projects and ten S&AI course pull requests linked to their official GitHub records.",
+      sanskar: "Sanskar Soni is a B.Tech CSE (AI & ML) student at Newton School of Technology in academic year 2026, with expected graduation in 2030. His portfolio highlights four individual projects and ten S&AI course pull requests linked to their official GitHub records.",
       minigit: "MiniGit demonstrates Git's content-addressable object model: file content is combined with a blob header, hashed with SHA-1, and stored by object ID. The portfolio's terminal is a browser-side simulation; the Python implementation and architecture notes are linked in the Projects section.",
       skills: "Applied skills shown in this portfolio include Python CLI and object-model work, JavaScript interfaces and async streaming, HTML/CSS, Groq API integration, prompt analysis, classification metrics, chronological time-series splits, input validation, and GitHub pull-request workflows. Each skill links to code or a submitted PR.",
       transformer: "In Transformer models, Self-Attention allows every token in an input sequence to dynamically score its relevance against every other token. It works through Query (Q), Key (K), and Value (V) projections: Attention(Q, K, V) = softmax((Q * K^T) / sqrt(d_k)) * V.",
@@ -2790,7 +2832,7 @@
       let answer = '';
       if (query.includes('hire') || query.includes('intern') || query.includes('job') || query.includes('contact') || query.includes('email')) answer = aiResponses.contact;
       else if (query.includes('project') || query.includes('built') || query.includes('make') || query.includes('repo')) {
-        answer = "The portfolio documents three technical builds:\n1. NEBULA: a Groq API playground with streaming UI and prompt tools.\n2. MiniGit: a Python Git-internals CLI plus a clearly labeled browser simulation.\n3. Self-Attention Explorer: an illustrative, fixed-weight browser demo.\nEach card links to its source and project documentation.";
+        answer = "The portfolio documents four technical builds:\n1. NEBULA: a Groq API playground with streaming UI and prompt tools.\n2. MiniGit: a Python Git-internals CLI plus a clearly labeled browser simulation.\n3. Self-Attention Explorer: an illustrative, fixed-weight browser demo.\n4. Perplexity Explorer: an interactive lab for token probabilities, surprisal, and sequence perplexity.\nEach card links to a live demo, source, or project documentation.";
       }
       else if (query.includes('contribution') || query.includes('pull request') || query.includes('s&ai') || query.includes('task id') || query.includes('pr #')) answer = aiResponses.opensources;
       else if (query.includes('git') || query.includes('minigit')) answer = aiResponses.minigit;
